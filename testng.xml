@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ParaBank API Suite">
+    <test name="ParaBank Api Testleri">
+        <classes>
+            <class name="com.parabank.api.tests.LoginTests" />
+            <class name="com.parabank.api.tests.CustomerTests" />
+            <class name="com.parabank.api.tests.AccountTests" />
+            <class name="com.parabank.api.tests.TransferTests" />
+        </classes>
+    </test>
+</suite>
